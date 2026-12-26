@@ -51,7 +51,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.2.0",
-    "amazon-cognito-identity-js": "^6.3.20",
+    "amazon-cognito-identity-js": "^10.0.0",
     "eslint": "^10.15.0",
     "homebridge": "^2.4.0",
     "nodemon": "^3.1.14",
